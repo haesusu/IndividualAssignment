@@ -18,7 +18,7 @@ class AboutActivity : AppCompatActivity() {
         setupBottomNav()
 
         binding.btnGithub.setOnClickListener {
-            val githubUrl = "https://github.com/haesusu/TaskMate"
+            val githubUrl = "https://github.com/haesusu/IndividualAssignment"
             val browserIntent = Intent(Intent.ACTION_VIEW, Uri.parse(githubUrl))
             startActivity(browserIntent)
         }
